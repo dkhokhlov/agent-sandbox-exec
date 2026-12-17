@@ -3,6 +3,9 @@ project(agent-sandbox-exec VERSION 0.1.3 LANGUAGES C)
 
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
+# Editor tooling (clangd) reads this database to resolve generated headers
+# such as agent_sandbox.skel.h, which live in the build directory.
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 # Install under /usr (Debian convention for a system package). Overridable on
 # the cmake command line with -DCMAKE_INSTALL_PREFIX=...

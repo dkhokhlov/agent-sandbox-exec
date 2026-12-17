@@ -4,3 +4,4 @@
 /vmlinux.h
 *.deb
 /.opencode
+/.codebase-index
